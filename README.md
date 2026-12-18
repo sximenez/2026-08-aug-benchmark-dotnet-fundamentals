@@ -94,7 +94,7 @@ The recipe is stored in a box (`assembly`):
 
 **JIT (recipe baking)**
 
-The baker (Just-In-Time compiler) of the kitchen (Common Language Runtime) only bakes when an order comes in (lazy).
+The baker (Just-In-Time `JIT` compiler) of the kitchen (Common Language Runtime `CLR`) only bakes when an order comes in (lazy).
 
 The baker bakes the recipe using available equipment (`CPU specs`),
 
