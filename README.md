@@ -72,7 +72,7 @@ dotnet run -c Release
 
 ```mermaid
 graph LR
-	A[Source] -->|Roslyn| B[IL]
+	A[Source] -->|Roslyn| B[CIL]
 	B -->|"CLR [JIT ...]"| C[Native]
 	C --> D[CPU]
 style D fill:yellow
@@ -82,9 +82,9 @@ Compilation is a kitchen baking code cakes that the CPU eats.
 
 **Roslyn (recipe writing)**
 
-The recipe writer (`Roslyn` compiler) turns C# source code into a universal recipe (Intermediate language `IL`). 
+The recipe writer (`Roslyn` compiler) turns C# source code into a universal recipe (Common Intermediate language `CIL`). 
 
-The recipe can be baked in any kitchen (Windows, Linux, etc.).
+The recipe can be baked in any `CLR`-equipped kitchen (Windows with .NET Framework, Linux with .NET Core, etc.).
 
 The recipe is stored in a box (`assembly`):
 
@@ -94,7 +94,7 @@ The recipe is stored in a box (`assembly`):
 
 **JIT (recipe baking)**
 
-The baker (`JIT` compiler) of the kitchen (`CLR`) only bakes when an order comes in (lazy).
+The kitchen's baker (`JIT` compiler) only bakes when an order comes in (lazy).
 
 The baker bakes the recipe using available equipment (`CPU specs`),
 
